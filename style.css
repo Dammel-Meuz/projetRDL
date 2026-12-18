@@ -3,7 +3,8 @@
     margin: 0;
     box-sizing: border-box;
 }
-.fonction {
-    
-
+.fonction{
+    color: rgb(37, 146, 241);
+    font-family:  Calibri, sans-serif;
+    font-size: 14px;
 }
